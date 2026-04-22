@@ -1,0 +1,7 @@
+C:\Users\chlru\GithubStudy\TextGame\bin\Debug\TextGame.exe.config
+C:\Users\chlru\GithubStudy\TextGame\bin\Debug\TextGame.exe
+C:\Users\chlru\GithubStudy\TextGame\bin\Debug\TextGame.pdb
+C:\Users\chlru\GithubStudy\TextGame\obj\Debug\TextGame.csproj.AssemblyReference.cache
+C:\Users\chlru\GithubStudy\TextGame\obj\Debug\TextGame.csproj.CoreCompileInputs.cache
+C:\Users\chlru\GithubStudy\TextGame\obj\Debug\TextGame.exe
+C:\Users\chlru\GithubStudy\TextGame\obj\Debug\TextGame.pdb
